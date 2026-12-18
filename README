@@ -1,0 +1,65 @@
+# Medical Data History Analysis
+
+## 1. Project Overview
+
+The Medical Data History Analysis project focuses on analyzing healthcare data using SQL (MySQL) to extract meaningful insights from patient records and hospital admissions.
+
+The objective of this project is to explore patient demographics, medical conditions, admission patterns, allergies, and doctor information. SQL queries are used to retrieve, filter, organize, and analyze the data to support better healthcare data management and decision-making.
+
+## 2. Tools Used
+
+- **MySQL:** For querying and analyzing medical data.
+- **SQL:** For data extraction, transformation, filtering, and analysis.
+- **GitHub:** For project documentation and version control.
+
+## 3. SQL Concepts Used
+
+The following SQL concepts were applied in this project:
+
+- SELECT and DISTINCT statements
+- WHERE and ORDER BY clauses
+- GROUP BY and HAVING clauses
+- Aggregate functions (COUNT, SUM, MIN, MAX)
+- JOIN operations
+- Subqueries
+- CASE statements and conditional logic
+- String functions (CONCAT, UPPER, LOWER, LENGTH)
+- Date functions and date filtering
+- NULL value handling
+- LIKE and BETWEEN operators
+- Data updating using UPDATE statements
+- BMI calculation and patient categorization
+
+## 4. Business Insights
+
+1. **Patient Demographics:** Analyzed patient distribution based on gender, age, birth year, and location.
+
+2. **Hospital Admissions:** Examined total admissions and identified patients admitted multiple times for the same diagnosis.
+
+3. **Disease Analysis:** Retrieved patient records associated with specific medical conditions such as Dementia and Epilepsy.
+
+4. **Allergy Analysis:** Analyzed patient allergy records to identify commonly reported allergies.
+
+5. **Geographical Analysis:** Examined patient distribution across different cities and provinces.
+
+6. **Patient Health Analysis:** Analyzed patient height, weight, weight groups, and obesity indicators to understand health-related patterns.
+
+7. **Doctor Analysis:** Connected patient admission records with doctor information to examine doctor specialties and associated diagnoses.
+
+8. **Data Quality:** Identified missing allergy information and replaced NULL values with 'NKA' to improve data consistency.
+
+## 5. Conclusion
+
+This project provided practical experience in using SQL to analyze healthcare data and extract meaningful information from multiple related tables.
+
+Through this analysis, I strengthened my understanding of SQL queries, joins, aggregate functions, data filtering, data cleaning, and analytical techniques.
+
+The project demonstrates how data analysis can help healthcare organizations understand patient records, monitor admission patterns, and make informed, data-driven decisions.
+
+## 6. Key Learning Outcomes
+
+- Improved practical knowledge of MySQL.
+- Gained experience working with relational databases.
+- Learned to analyze patient and hospital admission records.
+- Developed problem-solving and analytical skills.
+- Improved the ability to convert business questions into SQL queries.
